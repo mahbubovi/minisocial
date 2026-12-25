@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MiniSocial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p id="error" role="alert"></p>
+    <section id="auth" hidden>
+      <h1>MiniSocial</h1>
+      <form id="auth-form" class="stack">
+        <input name="username" placeholder="Username" required>
+        <input name="password" type="password" placeholder="Password (8+ characters)" minlength="8" required>
+        <button value="login">Log in</button>
+        <button value="register">Create account</button>
+      </form>
+    </section>
+    <section id="app" hidden>
+      <nav>
+        <button data-go="all">Everyone</button>
+        <button data-go="following">Following</button>
+        <button data-go="me">My profile</button>
+        <button id="logout">Log out</button>
+      </nav>
+      <div id="view"></div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
